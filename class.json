@@ -1,0 +1,41 @@
+{
+  "pickSets": [
+    {
+      "id": "de-del",
+      "name": "de · del · de la · de los · de las",
+      "words": [
+        { "word": "de",
+          "forms": ["de"],
+          "rule": {
+            "el": "Χωρίς άρθρο: πριν από όνομα, χώρα, mi/tu/su…, μετά από ποσότητα, ή για να πει από τι είναι ή τι είδους είναι (de María, de España, de mis abuelos, un kilo de patatas, de cristal, una taza de té, el número de teléfono)",
+            "es": "Sin artículo: delante de un nombre, un país, mi/tu/su…, tras una cantidad, o para decir de qué es o de qué tipo (de María, de España, de mis abuelos, un kilo de patatas, de cristal, una taza de té, el número de teléfono)",
+            "en": "No article: before a name, a country, mi/tu/su…, after an amount, or to say what it's made of or what kind it is (de María, de España, de mis abuelos, un kilo de patatas, de cristal, una taza de té, el número de teléfono)" } },
+        { "word": "del",
+          "forms": ["del"],
+          "slips": ["de el"],
+          "rule": {
+            "el": "de + el = del, πάντα ενωμένο (el coche del vecino· ποτέ «de el»)",
+            "es": "de + el = del, siempre junto (el coche del vecino; nunca «de el»)",
+            "en": "de + el = del, always joined (el coche del vecino; never 'de el')" } },
+        { "word": "de la",
+          "forms": ["de la"],
+          "rule": {
+            "el": "Με θηλυκό ουσιαστικό στον ενικό (la puerta de la cocina)",
+            "es": "Con un sustantivo femenino singular (la puerta de la cocina)",
+            "en": "With a feminine singular noun (la puerta de la cocina)" } },
+        { "word": "de los",
+          "forms": ["de los"],
+          "rule": {
+            "el": "Με αρσενικό ουσιαστικό στον πληθυντικό (los padres de los alumnos)",
+            "es": "Con un sustantivo masculino plural (los padres de los alumnos)",
+            "en": "With a masculine plural noun (los padres de los alumnos)" } },
+        { "word": "de las",
+          "forms": ["de las"],
+          "rule": {
+            "el": "Με θηλυκό ουσιαστικό στον πληθυντικό (las ventanas de las habitaciones)",
+            "es": "Con un sustantivo femenino plural (las ventanas de las habitaciones)",
+            "en": "With a feminine plural noun (las ventanas de las habitaciones)" } }
+      ]
+    }
+  ]
+}
